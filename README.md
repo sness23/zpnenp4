@@ -17,6 +17,7 @@ Isabelle/HOL, and other proof assistants.
 | [07-open-problems.md](docs/07-open-problems.md) | What remains to be done |
 | [08-cook-levin-deep-dive.md](docs/08-cook-levin-deep-dive.md) | Deep dive into the Saarland Cook-Levin mechanization |
 | [09-researchers.md](docs/09-researchers.md) | Researchers worldwide and their publication venues |
+| [10-canada.md](docs/10-canada.md) | Canadian researchers and groups |
 
 ## Key Takeaways
 
